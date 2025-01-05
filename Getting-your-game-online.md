@@ -7,7 +7,8 @@ If you want to play online, first you need to install the latest official patch 
 
 ## Updating the Master Server addresses
 
-1. Find your UT2004.ini file, which will be located in the "System" folder of your game install
+1. Find your UT2004.ini file, which will be located in the **"System"** folder of your game install.
+
     Some default install locations:
     * The original installer will install to _**C:\UT2004**_
     * GOG will install to _**C:\GOG Games\Unreal Tournament 2004**_
